@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Início - Acervo da Livraria</title>
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+  <!-- Cabeçalho com o nome do sistema e o menu -->
+  <header>
+    <h1>Acervo da Livraria</h1>
+    <nav>
+      <a href="index.html" class="ativo">Início</a>
+      <a href="livros.html">Livros</a>
+      <a href="cadastro.html">Cadastrar livro</a>
+    </nav>
+  </header>
+
+  <!-- Conteúdo principal da página -->
+  <main>
+    <h2>Dashboard</h2>
+
+    <!-- Cards com os indicadores (preenchidos pelo dashboard.js) -->
+    <div class="cards">
+      <div class="card">
+        <p>Títulos cadastrados</p>
+        <strong id="total-titulos">...</strong>
+      </div>
+      <div class="card">
+        <p>Exemplares em estoque</p>
+        <strong id="total-exemplares">...</strong>
+      </div>
+      <div class="card">
+        <p>Valor total do acervo</p>
+        <strong id="valor-total">...</strong>
+      </div>
+    </div>
+
+    <!-- Lista dos últimos livros cadastrados -->
+    <div class="caixa">
+      <h3>Últimos livros cadastrados</h3>
+      <ul id="ultimos"></ul>
+    </div>
+  </main>
+
+  <!-- Scripts: funções comuns e o script desta página -->
+  <script src="js/comum.js"></script>
+  <script src="js/dashboard.js"></script>
+</body>
+</html>

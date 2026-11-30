@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Livros - Acervo da Livraria</title>
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+  <!-- Cabeçalho com o nome do sistema e o menu -->
+  <header>
+    <h1>Acervo da Livraria</h1>
+    <nav>
+      <a href="index.html">Início</a>
+      <a href="livros.html" class="ativo">Livros</a>
+      <a href="cadastro.html">Cadastrar livro</a>
+    </nav>
+  </header>
+
+  <!-- Conteúdo principal da página -->
+  <main>
+    <h2>Livros do acervo</h2>
+
+    <!-- Campo de busca dinâmica pelo título -->
+    <div class="busca">
+      <label for="busca">Pesquisar por título</label>
+      <input type="text" id="busca" placeholder="Digite parte do título...">
+    </div>
+
+    <p id="info-total"></p>
+
+    <!-- Tabela de livros (linhas criadas pelo livros.js) -->
+    <table>
+      <thead>
+        <tr>
+          <th>Título</th>
+          <th>Autor</th>
+          <th class="esconder-celular">Gênero</th>
+          <th>Preço</th>
+          <th class="esconder-celular">Qtd.</th>
+          <th></th>
+        </tr>
+      </thead>
+      <tbody id="tabela-livros"></tbody>
+    </table>
+
+    <!-- Botões de paginação -->
+    <div class="paginacao">
+      <button class="botao" id="anterior">Anterior</button>
+      <span id="pagina-atual"></span>
+      <button class="botao" id="proxima">Próxima</button>
+    </div>
+  </main>
+
+  <!-- Scripts: funções comuns e o script desta página -->
+  <script src="js/comum.js"></script>
+  <script src="js/livros.js"></script>
+</body>
+</html>

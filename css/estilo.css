@@ -1,0 +1,197 @@
+/* Estilo geral do sistema */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f4f4f4;
+  color: #333;
+}
+
+/* Cabeçalho e menu */
+header {
+  background-color: #2c3e50;
+  color: #fff;
+  padding: 15px 20px;
+}
+
+header h1 {
+  margin: 0 0 10px 0;
+  font-size: 22px;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  margin-right: 15px;
+}
+
+nav a:hover,
+nav a.ativo {
+  text-decoration: underline;
+}
+
+/* Conteúdo principal */
+main {
+  max-width: 1000px;
+  margin: 20px auto;
+  padding: 0 15px;
+}
+
+h2 {
+  color: #2c3e50;
+}
+
+/* Cards do dashboard */
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.card {
+  flex: 1;
+  min-width: 200px;
+  background-color: #fff;
+  border-radius: 6px;
+  padding: 20px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.15);
+}
+
+.card p {
+  margin: 0;
+  color: #777;
+}
+
+.card strong {
+  display: block;
+  font-size: 28px;
+  margin-top: 8px;
+  color: #2c3e50;
+}
+
+.caixa {
+  background-color: #fff;
+  border-radius: 6px;
+  padding: 20px;
+  margin-top: 20px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.15);
+}
+
+/* Tabela */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #fff;
+}
+
+th,
+td {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+  text-align: left;
+}
+
+th {
+  background-color: #34495e;
+  color: #fff;
+}
+
+/* Formulário */
+label {
+  display: block;
+  margin-top: 12px;
+  font-weight: bold;
+}
+
+input {
+  width: 100%;
+  padding: 8px;
+  margin-top: 4px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 15px;
+}
+
+.erro {
+  color: #c0392b;
+  font-size: 13px;
+}
+
+/* Botões */
+.botao {
+  display: inline-block;
+  background-color: #2980b9;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  padding: 8px 14px;
+  font-size: 15px;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.botao:hover {
+  background-color: #1f6391;
+}
+
+.botao:disabled {
+  background-color: #999;
+  cursor: default;
+}
+
+.botao-cinza {
+  background-color: #7f8c8d;
+}
+
+/* Busca e paginação */
+.busca {
+  margin-bottom: 15px;
+}
+
+.paginacao {
+  margin-top: 15px;
+  text-align: center;
+}
+
+.paginacao span {
+  margin: 0 10px;
+}
+
+/* Mensagens */
+.mensagem {
+  padding: 10px;
+  border-radius: 4px;
+  margin-bottom: 15px;
+}
+
+.sucesso {
+  background-color: #d4edda;
+  color: #155724;
+}
+
+.falha {
+  background-color: #f8d7da;
+  color: #721c24;
+}
+
+/* Telas pequenas (celular) */
+@media (max-width: 600px) {
+  .card {
+    min-width: 100%;
+  }
+
+  /* Esconde colunas menos importantes no celular */
+  .esconder-celular {
+    display: none;
+  }
+
+  th,
+  td {
+    padding: 6px;
+    font-size: 14px;
+  }
+}
